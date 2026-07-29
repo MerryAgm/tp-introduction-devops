@@ -5,18 +5,22 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>CloudOps Engineering Lab</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header class="site-header">
     <div class="container header-inner">
-      <div class="logo">
-        <span class="logo-mark">&gt;_</span>
-        <span class="logo-text">CloudOps<span class="logo-accent">.lab</span></span>
+      <a class="logo" href="https://github.com/Mficius/tp-introduction-devops" target="_blank" rel="noopener">
+        <img src="images/cloudops-logo-mark.png" alt="CloudOps Engineering Lab" class="logo-img">
+      </a>
+      <div class="header-right">
+        <span class="header-tag">site vitrine — projet du TP</span>
+        <a class="header-repo" href="https://github.com/Mficius/tp-introduction-devops" target="_blank" rel="noopener">
+          <span class="repo-icon">&lt;/&gt;</span> GitHub
+        </a>
       </div>
-      <span class="header-tag">site vitrine — projet du TP</span>
     </div>
   </header>
 
@@ -32,6 +36,7 @@
           <code>main</code>.
         </p>
         <a class="cta" href="#stack">Voir la stack</a>
+        <a class="cta cta-ghost" href="https://github.com/Mficius/tp-introduction-devops" target="_blank" rel="noopener">Voir sur GitHub</a>
       </div>
 
       <div class="hero-visual" aria-hidden="true">
@@ -39,7 +44,7 @@
           <div class="terminal-bar">
             <span class="dot dot-red"></span>
             <span class="dot dot-amber"></span>
-            <span class="dot dot-teal"></span>
+            <span class="dot dot-blue"></span>
             <span class="terminal-title">alice@cloudops-lab</span>
           </div>
           <pre class="terminal-body"><code id="typed-code"></code><span class="cursor">&#9608;</span></pre>
@@ -89,6 +94,15 @@
       </p>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img src="images/cloudops-logo-mark.png" alt="CloudOps Engineering Lab" class="footer-logo">
+      <a href="https://github.com/Mficius/tp-introduction-devops" target="_blank" rel="noopener">
+        github.com/Mficius/tp-introduction-devops
+      </a>
+    </div>
+  </footer>
 
   <script src="script.js"></script>
 </body>

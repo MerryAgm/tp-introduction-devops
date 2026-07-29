@@ -2,6 +2,8 @@
 
 Site vitrine de démonstration — **CloudOps Engineering Lab**.
 
+Dépôt GitHub : https://github.com/Mficius/tp-introduction-devops
+
 Ce dépôt sert de support au TP *Introduction au DevOps — Git & GitHub*.
 Le site fonctionne déjà : chaque étudiant clone le projet, travaille sur sa
 propre branche `feature/prenom`, ajoute une fonctionnalité, puis ouvre une

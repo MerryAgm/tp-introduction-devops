@@ -8,7 +8,7 @@ const commands = [
   { text: '\n$ git commit -m "Ajout de la section Contact"', pause: 700 },
   { text: '\n  [feature/alice 3a1f9c2] Ajout de la section Contact', pause: 500, dim: true },
   { text: '\n\n$ git push origin feature/alice', pause: 900 },
-  { text: '\n  -> Pull Request prête sur GitHub ✔', pause: 1600, dim: true },
+  { text: '\n  -> Pull Request prête : github.com/Mficius/tp-introduction-devops ✔', pause: 1600, dim: true },
 ];
 
 const target = document.getElementById('typed-code');
