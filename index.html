@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CloudOps Engineering Lab</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="logo">
+        <span class="logo-mark">&gt;_</span>
+        <span class="logo-text">CloudOps<span class="logo-accent">.lab</span></span>
+      </div>
+      <span class="header-tag">site vitrine — projet du TP</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-copy">
+        <p class="eyebrow">CloudOps Engineering Lab</p>
+        <h1>On construit l'infrastructure. <br>Vous construisez la suite.</h1>
+        <p class="lede">
+          Ce site est le point de départ du TP Git &amp; GitHub. Chaque
+          membre de l'équipe travaille sur sa propre branche, puis propose
+          ses changements par Pull Request avant qu'ils rejoignent
+          <code>main</code>.
+        </p>
+        <a class="cta" href="#stack">Voir la stack</a>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="terminal">
+          <div class="terminal-bar">
+            <span class="dot dot-red"></span>
+            <span class="dot dot-amber"></span>
+            <span class="dot dot-teal"></span>
+            <span class="terminal-title">alice@cloudops-lab</span>
+          </div>
+          <pre class="terminal-body"><code id="typed-code"></code><span class="cursor">&#9608;</span></pre>
+        </div>
+      </div>
+    </section>
+
+    <section class="stack" id="stack">
+      <div class="container">
+        <p class="section-eyebrow">Ce que fait l'équipe</p>
+        <h2>Trois briques, une seule branche <code>main</code></h2>
+
+        <div class="card-grid">
+          <article class="card">
+            <span class="card-index">01</span>
+            <h3>Infrastructure cloud</h3>
+            <p>Provisionnement et supervision des environnements sur
+              lesquels le site tourne.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">02</span>
+            <h3>Intégration continue</h3>
+            <p>Chaque Pull Request est vérifiée avant fusion : c'est le
+              cœur de ce TP.</p>
+          </article>
+
+          <article class="card">
+            <span class="card-index">03</span>
+            <h3>Déploiement</h3>
+            <p>Une fois mergé sur <code>main</code>, le code est prêt à
+              partir en production.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="todo container">
+      <p class="section-eyebrow">À vous de jouer</p>
+      <h2>Cette page n'est qu'un point de départ</h2>
+      <p class="todo-lede">
+        Sur votre branche <code>feature/votre-prenom</code>, ajoutez une
+        fonctionnalité au site : un menu de navigation, une section
+        « À propos », une galerie, un formulaire de contact, un pied de
+        page, une carte, de nouvelles couleurs&nbsp;… Committez, poussez,
+        ouvrez une Pull Request.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
